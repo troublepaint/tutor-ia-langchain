@@ -1,0 +1,14 @@
+langchain
+langchain-google-genai
+langchain-postgres
+langchain-community
+langchain-text-splitters
+langgraph-checkpoint-postgres
+psycopg[binary]
+pypdf
+supabase
+streamlit
+python-dotenv
+ddgs
+requests
+psycopg-pool
