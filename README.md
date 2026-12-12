@@ -3,7 +3,7 @@
 Asistente académico construido con **LangChain** (`create_agent`) que responde preguntas sobre documentos de clase mediante **RAG**, usa **herramientas externas** (clima y búsqueda web), guarda las **conversaciones de cada usuario** y está **desplegado en la nube**.
 
 - **Aplicación desplegada:** https://tutor-ia-mark.streamlit.app
-- **Video de demostración:** [enlace al video]
+- **Video de demostración:** https://drive.google.com/file/d/1y_ck_7XQbuS04fsFaedieSdnMzD-tQOG/view?usp=sharing
 
 ## Arquitectura
 
